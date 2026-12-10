@@ -1,0 +1,7 @@
+{"timestamp": "2026-12-09T23:59:10.799787", "level": "INFO", "logger": "app", "message": "Starting up the application...", "module": "main", "function": "lifetime", "filename": "main.py", "line": 20}
+{"timestamp": "2026-12-10T00:02:48.443839", "level": "INFO", "logger": "app", "message": "Starting up the application...", "module": "main", "function": "lifetime", "filename": "main.py", "line": 20}
+{"timestamp": "2026-12-10T00:02:50.520142", "level": "INFO", "logger": "app", "message": "GET http://127.0.0.1:8000/- 404-0.00", "module": "main", "function": "log_request", "filename": "main.py", "line": 44}
+{"timestamp": "2026-12-10T00:02:50.625438", "level": "INFO", "logger": "app", "message": "GET http://127.0.0.1:8000/favicon.ico- 404-0.00", "module": "main", "function": "log_request", "filename": "main.py", "line": 44}
+{"timestamp": "2026-12-10T00:03:54.691313", "level": "INFO", "logger": "app", "message": "GET http://127.0.0.1:8000/register- 404-0.01", "module": "main", "function": "log_request", "filename": "main.py", "line": 44}
+{"timestamp": "2026-12-10T00:07:13.357645", "level": "INFO", "logger": "app", "message": "GET http://127.0.0.1:8000/docs?utm_source=chatgpt.com- 200-0.03", "module": "main", "function": "log_request", "filename": "main.py", "line": 44}
+{"timestamp": "2026-12-10T00:07:14.845189", "level": "INFO", "logger": "app", "message": "GET http://127.0.0.1:8000/openapi.json- 200-0.38", "module": "main", "function": "log_request", "filename": "main.py", "line": 44}
